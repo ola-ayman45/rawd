@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا - رواد</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Cairo', 'sans-serif'] },
+                    colors: {
+                        primary: '#1d818b',
+                        secondary: '#0a101d',
+                        boxBlue: '#d9f2f5',
+                        lightBg: '#f0f9fa'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .footer-logo-white {
+            filter: brightness(0) invert(1); /* Turns teal to white */
+        }
+    </style>
+</head>
+<body class="bg-white overflow-x-hidden">
+    <!-- Loader / شاشة التحميل -->
+    <div id="loader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-white transition-opacity duration-500">
+        <div class="w-16 h-16 border-4 border-gray-200 border-t-primary rounded-full animate-spin mb-4"></div>
+        <div class="text-primary text-2xl font-black">
+            رو<span class="text-secondary">اد</span>
+        </div>
+    </div>
+
+     <!-- زر واتساب العائم -->
+    <a href="#" class="whatsapp-btn shadow-lg" aria-label="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- القائمة العلوية -->
+    <nav class="bg-white py-4 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold text-primary flex items-center gap-1">
+                <img src="images/رواد.png" alt="منصة رواد" class="h-10">
+                <div class="w-2 h-2 bg-primary rounded-full mb-4"></div>
+            </a>
+
+            <ul class="hidden md:flex gap-10 font-bold text-gray-700 items-center">
+                <li><a href="index.html" class="nav-link transition">الرئيسية</a></li>
+                <li><a href="consultation.html" class="nav-link transition">خدماتنا</a></li>
+                <li><a href="about us.html" class="nav-link transition">من نحن</a></li>
+                <li><a href="conntact us.html" class="nav-link transition">تواصل معنا</a></li>
+            </ul>
+
+            <div class="flex items-center gap-4">
+                <button class="hidden sm:block bg-secondary text-white px-6 py-2 rounded font-bold hover:bg-gray-800 transition">
+                    استشارة مجاناً !
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden text-secondary text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center gap-8 text-2xl font-bold translate-x-full md:hidden">
+            <button id="close-menu-btn" class="absolute top-8 right-8 text-4xl text-secondary">&times;</button>
+            <a href="index.html" class="nav-link">الرئيسية</a>
+            <a href="consultation.html" class="nav-link">خدماتنا</a>
+            <a href="about us.html" class="nav-link">من نحن</a>
+            <a href="conntact us.html" class="nav-link">تواصل معنا</a>
+            <button class="bg-secondary text-white px-8 py-3 rounded-xl text-lg">استشارة مجانية</button>
+        </div>
+    </nav>
+    <section class="max-w-7xl mx-auto px-6 py-16 text-center relative">
+        <div class="absolute top-10 left-10 opacity-20 hidden md:block"><i class="fas fa-certificate text-4xl text-primary"></i></div>
+        <div class="absolute bottom-10 right-10 opacity-20 hidden md:block"><i class="fas fa-code text-4xl text-primary"></i></div>
+        <img src="data:image/svg+xml;utf8,<svg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'><circle cx='20' cy='20' r='18' stroke='%2393c5fd' stroke-width='4' stroke-dasharray='4 4'/></svg>" class="absolute top-0 right-1/4 opacity-50 floating-shape hidden md:block" alt="shape">
+        <img src="data:image/svg+xml;utf8,<svg width='30' height='30' viewBox='0 0 30 30' fill='none' xmlns='http://www.w3.org/2000/svg'><rect width='24' height='24' transform='rotate(15)' fill='%23bfdbfe' rx='4'/></svg>" class="absolute top-1/2 right-10 opacity-70 floating-shape-delay hidden md:block" alt="shape">
+        
+        <p class="text-gray-400 font-bold mb-4">— خدماتنا —</p>
+        <h1 class="text-4xl md:text-5xl font-black text-secondary leading-tight">
+            تفقد خدماتنا المميزة و الرائدة في مجال <br> التسويق الرقمي !
+        </h1>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <a href="prodect.html" class="service-box hover:no-underline block">التسويق الالكتروني</a>
+            <a href="prodect2.html" class="service-box hover:no-underline block">إدارة صفحات سوشيال ميديا</a>
+            <a href="prodect3.html" class="service-box hover:no-underline block">إدارة الحملات الترويجية</a>
+            <a href="prodect4.html" class="service-box hover:no-underline block">إنشاء المواقع الالكترونية</a>
+            <a href="prodect5.html" class="service-box md:col-span-2 hover:no-underline block">تحسين محركات البحث SEO</a>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="text-center mb-12 px-6">
+            <p class="text-gray-400 font-bold mb-2">— خدماتنا —</p>
+            <h2 class="text-3xl font-black text-secondary">
+                يحتاج مشروعك الجديد إلى تسويق جيد <br> ليصبح من مجرد فكرة إلى بداية مشرقة !
+            </h2>
+        </div>
+
+        <div class="bg-primary text-white py-20">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-right">
+                <div class="detail-card">
+                    <span class="text-sm opacity-60 font-bold">01</span>
+                    <h3 class="text-xl font-bold my-4">تحسين محركات البحث SEO</h3>
+                    <p class="text-sm opacity-80 leading-relaxed mb-6">نرفع ظهور موقعك في نتائج البحث لزيادة الزيارات وتحقيق نمو مستدام.</p>
+                    <button class="order-btn">اطلب تصميمك الآن !</button>
+                </div>
+                <div class="detail-card">
+                    <span class="text-sm opacity-60 font-bold 02">02</span>
+                    <h3 class="text-xl font-bold my-4">إدارة الحملات الإعلانية</h3>
+                    <p class="text-sm opacity-80 leading-relaxed mb-6">نخطط وننفذ حملات إعلانية مدروسة تصل إلى جمهورك المستهدف بدقة.</p>
+                    <button class="order-btn">اطلب تصميمك الآن !</button>
+                </div>
+                <div class="detail-card">
+                    <span class="text-sm opacity-60 font-bold">03</span>
+                    <h3 class="text-xl font-bold my-4">إدارة حسابات التواصل</h3>
+                    <p class="text-sm opacity-80 leading-relaxed mb-6">نصنع محتوى جذاب يعكس هوية علامتك التجارية وندير حساباتك باحتراف.</p>
+                    <button class="order-btn">اطلب تصميمك الآن !</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-lightBg">
+        <div class="max-w-3xl mx-auto text-center px-6">
+            <h2 class="text-2xl font-black text-secondary mb-8">هل تريد ان تصلك عروضنا ؟</h2>
+            <form id="newsletterForm" class="flex flex-col md:flex-row gap-0 shadow-lg rounded-lg overflow-hidden">
+                <input type="email" placeholder="البريد الالكتروني" class="flex-1 px-6 py-4 outline-none text-right">
+                <button type="submit" class="bg-secondary text-white px-10 py-4 font-bold hover:bg-black transition">انضم الينا</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-right">
+                <div class="text-center md:text-right">
+                    <a href="index.html" class="block mb-8">
+                        <img src="images/رواد.png" alt="منصة رواد" class="h-10 footer-logo-white mx-auto md:mr-0">
+                    </a>
+                    <p class="text-sm opacity-80 leading-relaxed mb-8">
+                        نجمع بين قوة الابتكار والتكنولوجيا لنقدم حلولاً رقمية متكاملة بصدق عمل متخصص ومؤهل لنكون شريكك التقني!
+                    </p>
+                    <div class="flex justify-end gap-4">
+                        <a href="#" class="social-icon-footer"><i class="far fa-envelope"></i></a>
+                        <a href="#" class="social-icon-footer"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon-footer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-footer"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-black mb-8 text-xl">الصفحات</h4>
+                    <ul class="space-y-4 opacity-70 text-sm">
+                        <li><a href="index.html" class="hover:opacity-100 transition">الرئيسية</a></li>
+                        <li><a href="consultation.html" class="hover:opacity-100 transition">خدماتنا</a></li>
+                        <li><a href="conntact us.html" class="hover:opacity-100 transition">تواصل معنا</a></li>
+                        <li><a href="about us.html" class="hover:opacity-100 transition">من نحن</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-black text-xl mb-8">الشركة</h4>
+                    <ul class="space-y-4 opacity-80 text-sm">
+                        <li>سياسة الخصوصية</li>
+                        <li>البنود والظروف</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-black text-xl mb-8">مجتمعنا</h4>
+                    <ul class="space-y-4 opacity-80 text-sm">
+                        <li>مساعدة</li>
+                        <li>الاستشارات المجانية</li>
+                        <li>البريد الالكتروني</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
